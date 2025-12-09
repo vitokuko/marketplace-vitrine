@@ -1,0 +1,20 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_2080_12)">
+<rect x="15" y="11" width="70" height="70" rx="35" fill="white"/>
+<path d="M36.6665 36H45.6758C46.2013 35.9999 46.7216 36.1034 47.2071 36.3045C47.6926 36.5056 48.1337 36.8004 48.5052 37.172L52.6665 41.3333M40.6665 48H36.6665M45.3332 40L47.9998 42.6667C48.1749 42.8418 48.3138 43.0496 48.4086 43.2784C48.5033 43.5072 48.5521 43.7524 48.5521 44C48.5521 44.2476 48.5033 44.4928 48.4086 44.7216C48.3138 44.9504 48.1749 45.1582 47.9998 45.3333C47.8247 45.5084 47.6169 45.6473 47.3881 45.7421C47.1593 45.8368 46.9141 45.8856 46.6665 45.8856C46.4189 45.8856 46.1737 45.8368 45.9449 45.7421C45.7161 45.6473 45.5083 45.5084 45.3332 45.3333L43.3332 43.3333C42.1865 44.48 40.3692 44.6093 39.0705 43.636L38.6665 43.3333" stroke="#389EBF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40.6665 44.6667V50.6667C40.6665 53.1814 40.6665 54.4374 41.4478 55.2187C42.2292 56 43.4852 56 45.9998 56H57.9998C60.5145 56 61.7705 56 62.5518 55.2187C63.3332 54.4374 63.3332 53.1814 63.3332 50.6667V46.6667C63.3332 44.152 63.3332 42.896 62.5518 42.1147C61.7705 41.3334 60.5145 41.3334 57.9998 41.3334H46.6665" stroke="#389EBF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54.3332 48.6667C54.3332 49.2855 54.0873 49.879 53.6498 50.3166C53.2122 50.7542 52.6187 51 51.9998 51C51.381 51 50.7875 50.7542 50.3499 50.3166C49.9123 49.879 49.6665 49.2855 49.6665 48.6667C49.6665 48.0479 49.9123 47.4544 50.3499 47.0168C50.7875 46.5792 51.381 46.3334 51.9998 46.3334C52.6187 46.3334 53.2122 46.5792 53.6498 47.0168C54.0873 47.4544 54.3332 48.0479 54.3332 48.6667Z" stroke="#389EBF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_2080_12" x="0" y="0" width="100" height="100" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.14902 0 0 0 0 0.184314 0 0 0 0 0.352941 0 0 0 0.3 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2080_12"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2080_12" result="shape"/>
+</filter>
+</defs>
+</svg>
